@@ -1,5 +1,4 @@
-![logo cloudmedix](https://avatars.githubusercontent.com/u/186869766?s=200&v=4)
-# Wiki for Staff Management Microservice
+# Wiki for Staff Management Microservice⚕️ 
 
 ### **Level of Completion**
 - **Current Status:** Production-Ready - **Release 1.0.5** 🚀 
@@ -13,7 +12,7 @@
 - **Integration:**
   - With authorization microservice.
 
-### **Overview of Staff (Doctor) Entity**
+### **Overview of Staff (Doctor) Entity 👨‍⚕️**
 
 The **Doctor** entity represents the healthcare professionals in the system. Below is a detailed explanation of the schema used to model a doctor:
 ### **Field Descriptions:**
